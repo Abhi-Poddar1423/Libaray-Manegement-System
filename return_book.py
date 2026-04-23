@@ -6,7 +6,7 @@ def return_book():
     print("      RETURN BOOK MODULE      ")
     print("="*30)
     
-    # Redesigned Input
+
     book_name = input("📝 Enter Book Title to return: ").strip().upper()
     
     if book_name in issued_books:
@@ -17,7 +17,7 @@ def return_book():
         
         days_kept = (return_date - issue_date).days
         
-        # Redesigned Output Details
+
         print(f"\n{'-'*10} TRANSACTION RECEIPT {'-'*10}")
         print(f"📖 Book Name    : {book_name}")
         print(f"👤 Issued To    : {record['student']}")
@@ -25,7 +25,7 @@ def return_book():
         print(f"📅 Return Date  : {return_date}")
         print(f"⏳ Days Kept    : {days_kept} days (Allowed: {allotted_days} days)")
         
-        # Fine Logic Output Redesign
+        
         if days_kept > allotted_days:
             extra_days = days_kept - allotted_days
             fine = 0
@@ -42,7 +42,7 @@ def return_book():
             print(f"✅ STATUS       : RETURNED ON TIME")
             print(f"💸 TOTAL FINE    : Nil")
 
-        # Data update logic
+        
         del issued_books[book_name]
         books.append(book_name)
         

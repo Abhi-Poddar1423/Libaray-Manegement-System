@@ -5,7 +5,7 @@ from return_book import return_book
 
 def library():
     while True:
-        # Redesigned Menu for better clarity
+        
         print("\n" + "╔" + "═"*38 + "╗")
         print("║      📚 LIBRARY MANAGEMENT SYSTEM      ║")
         print("╠" + "═"*38 + "╣")
@@ -17,7 +17,7 @@ def library():
         print("╚" + "═"*38 + "╝")
 
         try:
-            # Better prompt interaction
+            
             choice = input("👉 Enter your choice (1-5): ").strip()
             
             if choice == '1':
